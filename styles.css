@@ -35,7 +35,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .main-grid{
     display: grid;
-    grid-template-columns: 1fr 7fr;
+    grid-template-columns: 1fr 6fr;
     grid-template-rows: 1fr 5fr;
     height: 100vh;
 }
@@ -48,6 +48,8 @@ h1, h2, h3, h4, h5, h6 {
 .header{
   grid-row: 1/2;
   grid-column: 2/3;
+  margin-left: 20px;
+  margin-right: 5%;
 }
 
 .main-content{
@@ -111,7 +113,8 @@ img{
 }
 
 ul{
- padding: 20px; 
+  padding-top: 5px;
+ padding-bottom: 20px; 
  color: white;
  margin-left: 10px;
 }
@@ -147,6 +150,39 @@ right: 5px;
   width: 40px;
   position: relative;
   top: 10px;
+}
+
+.notification-section{
+display: flex;
+gap: 20px;
+align-items: center;
+margin-top: 15px;
+
+}
+
+.search-box{
+  flex: 2;
+}
+
+input{
+  width: 90%;
+  border-radius: 25px;
+  background-color: rgb(218, 218, 218);
+  border: none;
+}
+
+#search-icon, #bell{
+  height: 25px;
+  position: relative;
+}
+
+#search-icon{
+  left: 10px;
+}
+
+.header p {
+  font-weight: bold;
+  position: relative;
 }
 
 
