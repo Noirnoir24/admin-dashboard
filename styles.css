@@ -50,6 +50,19 @@ h1, h2, h3, h4, h5, h6 {
   grid-column: 2/3;
   margin-left: 20px;
   margin-right: 5%;
+  position: relative;
+}
+
+.header::before{
+  content: ""; 
+  position: absolute; 
+  top: 5px; 
+  left: -50px; 
+  right: -5px; 
+  bottom: -5px; 
+  box-shadow: 0px 5px 4px rgba(0, 0, 0, 0.3);
+  z-index: -1; 
+  width: 150%;
 }
 
 .main-content{
@@ -113,10 +126,10 @@ img{
 }
 
 ul{
+  padding-left: 30px;
   padding-top: 5px;
  padding-bottom: 20px; 
  color: white;
- margin-left: 10px;
 }
 
 
@@ -152,6 +165,8 @@ right: 5px;
   top: 10px;
 }
 
+
+
 .notification-section{
 display: flex;
 gap: 20px;
@@ -180,9 +195,55 @@ input{
   left: 10px;
 }
 
-.header p {
+.header-profile{
+  display:flex;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.greeting p:nth-child(2){
+  font-size: 22px;
   font-weight: bold;
   position: relative;
+  bottom: 3px;
+}
+
+.greeting{
+  flex: 4;
+  display: flex;
+  padding-left: 20px;
+  gap: 20px;
+  position: relative;
+}
+
+.profile-menu{
+  display: flex;
+  flex: 2;
+  justify-content: end;
+  gap: 25px;
+  align-items: end;
+}
+
+.greeting-pic{
+  height: 60px;
+  width: 60px;
+  position: relative;
+  align-self: start;
+}
+
+.greeting div{
+  position: relative;
+  top: 5px;
+}
+
+button{
+ height: fit-content;
+ width: 90px;
+ padding: 5px 10px 5px 10px;
+ border-radius: 25px;
+ border: none;
+ background-color: rgb(27, 135, 223);
+ color: white;
 }
 
 
