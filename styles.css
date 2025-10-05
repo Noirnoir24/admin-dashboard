@@ -55,10 +55,8 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .main-content{
-   position: relative;
     display: grid;
     grid-template-columns: 4fr 1fr;
-    grid-template-rows: 1fr 1fr;
     grid-row: 2/3;
     background-color: rgb(231, 231, 231);
     z-index: -1;
@@ -241,7 +239,12 @@ button{
 }
 
 .announcements-section{
-  padding-top: 20px;
+  padding-top: 22px;
+  padding-right: 30px;
+}
+
+.announcements-section h2{
+  margin-bottom: 2px;
 }
 
 .card-description p:nth-child(1){
@@ -249,9 +252,35 @@ button{
 }
 
 .announcement-container{
-
+ background-color: white;
+ padding: 30px 30px 10px 30px;
+ border-radius: 5px;
+ box-shadow: 2px 3px 3px rgb(194, 194, 194);
 }
 
+.announcement p{
+  overflow-y: hidden;
+    display: -webkit-box;
+   -webkit-line-clamp: 3; /* number of lines to show */
+   -webkit-box-orient: vertical;
+   text-overflow: ellipsis;
+   padding-bottom: 1px;
+}
+
+.announcement{
+  line-height: 1;
+  font-size: 13.5px;
+  padding-bottom: 15px;
+}
+
+.announcement:nth-child(2){
+  border-top: solid 1px;
+  border-bottom: solid 1px;
+}
+
+.announcement:nth-child(2),.announcement:nth-child(3) {
+ padding-top: 15px;
+}
 
 
 
