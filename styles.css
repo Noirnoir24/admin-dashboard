@@ -57,6 +57,7 @@ h1, h2, h3, h4, h5, h6 {
 .main-content{
     display: grid;
     grid-template-columns: 4fr 1fr;
+    grid-template-rows: auto 1fr;
     grid-row: 2/3;
     background-color: rgb(231, 231, 231);
     z-index: -1;
@@ -98,12 +99,15 @@ img{
 
 .trend{
   display: flex;
-  gap: 10px;
+  gap: 15px;
+  line-height: 1;
+  font-size: 14px;
+  padding-bottom: 10px;
 }
 
 .description{
   position: relative;
-  bottom: 8px;
+  bottom: 0px;
 }
 
 .card-icons{
@@ -280,6 +284,23 @@ button{
 
 .announcement:nth-child(2),.announcement:nth-child(3) {
  padding-top: 15px;
+}
+
+.trending-section{
+ padding-top: 20px;
+  padding-right: 30px;
+}
+
+.trending-container{
+  padding: 20px 0px 8px 20px;
+   background-color: white;
+ border-radius: 5px;
+ box-shadow: 2px 3px 3px rgb(194, 194, 194);
+}
+
+.trend div{
+  position: relative;
+  top: 9px;
 }
 
 
